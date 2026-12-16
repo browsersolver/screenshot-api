@@ -14,7 +14,7 @@ Use it for link previews, visual monitoring, QA, reporting and archiving — wit
 
 | Endpoint | Request | Credits |
 |---|---|---|
-| [Website Screenshot API](#website-screenshot-api) | `GET /v1/website/screenshot` | 2 |
+| [Website Screenshot API](#website-screenshot-api) | `GET /v1/website/screenshot` | 200 |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Turn any public URL into a PNG, JPEG, WebP, or PDF asset rendered by BrowserSolver. No local Chromium fleet to operate.
 
-`GET https://api.browsersolver.com/v1/website/screenshot` · **2 credits per request** · [API reference](https://app.browsersolver.com/openapi)
+`GET https://api.browsersolver.com/v1/website/screenshot` · **200 credits per request** · [API reference](https://app.browsersolver.com/openapi)
 
 ### Request parameters
 
@@ -164,7 +164,7 @@ Create an account on [BrowserSolver](https://app.browsersolver.com/register), co
 
 ### How much does a request cost?
 
-Credits per call: `/v1/website/screenshot` **2**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
+Credits per call: `/v1/website/screenshot` **200**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
 
 ### What does the API return?
 
